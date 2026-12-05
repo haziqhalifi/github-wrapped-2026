@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080d12">
+  <meta name="description" content="Your year on GitHub, compiled into a shareable developer story. Public or signed-in private recap.">
+  <title>GitHub Wrapped — Your year in code</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./style.css">
+  <link rel="stylesheet" href="./programmer.css">
+  <link rel="stylesheet" href="./wrapped.css?v=17">
+  <script>if(new URLSearchParams(location.search).get('private')==='1')document.documentElement.classList.add('awaiting-private-recap');</script>
+</head>
+<body>
+  <div class="noise" aria-hidden="true"></div>
+  <header class="site-header">
+    <a class="brand" href="/" aria-label="GitHub Wrapped home"><span class="brand-mark">&gt;_</span><span>github<span class="brand-slash">/</span><strong>wrapped</strong></span></a>
+    <span class="edition"><span class="live-dot"></span> YEAR_IN_CODE: 2026</span>
+    <a class="header-link" href="#make">Make yours <span aria-hidden="true">↗</span></a>
+  </header>
+  <section id="recap-loading" class="recap-loading" role="dialog" aria-modal="true" aria-labelledby="recap-loading-title" aria-hidden="true">
+    <div class="recap-loading-window">
+      <div class="recap-loading-bar"><span class="window-dots" aria-hidden="true"><i></i><i></i><i></i></span><span>github-wrapped / compiling.ts</span><span>2026</span></div>
+      <div class="recap-loading-body">
+        <div class="recap-loading-eyebrow">// YOUR YEAR IN CODE</div>
+        <h1 id="recap-loading-title">Compiling your full year<span class="recap-loading-ellipsis" aria-hidden="true">...</span></h1>
+        <p id="recap-loading-detail" class="recap-loading-detail" role="status" aria-live="polite">Checking your GitHub session…</p>
+        <div class="recap-loading-track" aria-hidden="true"><span></span></div>
+        <ol class="recap-loading-steps" aria-label="Loading steps">
+          <li data-loading-step="session" class="active"><span>01</span> Secure connection</li>
+          <li data-loading-step="profile"><span>02</span> Your GitHub profile</li>
+          <li data-loading-step="contributions"><span>03</span> Private and public contributions</li>
+          <li data-loading-step="render"><span>04</span> Build your story</li>
+        </ol>
+        <div id="recap-loading-actions" class="recap-loading-actions" hidden><button type="button" id="recap-loading-retry">Try again</button><button type="button" id="recap-loading-exit">Back to home</button></div>
+      </div>
+      <div class="recap-loading-footer"><span>⑂ main &nbsp; ● compiling</span><span>PRIVATE RECAP · ONLY YOU CAN SEE THIS</span></div>
+    </div>
+  </section>
+  <main>
+    <section class="hero" id="make" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="eyebrow-dot"></span> $ ./your-year-in-code</div>
+        <h1 id="hero-title">Your year,<br><em>compiled.</em><span class="cursor">_</span></h1>
+        <p class="hero-sub">Commits, pull requests, and projects — the highlights of your GitHub year, rendered as a story.</p>
+        <form id="wrap-form" class="wrap-form">
+          <label for="username">$ github-wrapped --user</label>
+          <div class="input-row"><span aria-hidden="true">github.com/</span><input id="username" name="username" autocomplete="off" spellcheck="false" maxlength="39" placeholder="your-username" required pattern="[A-Za-z0-9](?:[A-Za-z0-9-]{0,37}[A-Za-z0-9])?" value="haziqhalifi"><button type="submit">Unwrap my year</button></div>
+          <div class="form-bottom"><span>Public mode · no sign in required</span><label class="year-label" for="year">--year <select id="year" name="year"><option value="2026">2026</option><option value="2025">2025</option></select></label></div>
+        </form>
+        <div class="private-entry"><span class="private-divider">OR UNLOCK THE FULL PICTURE</span><a href="/api/github/login" target="_top" class="signin-button" id="signin-button"><span class="signin-icon">{✳}</span> <span id="signin-label">Sign in with GitHub</span> <span class="signin-tail">PRIVATE + PUBLIC</span></a><p id="private-help">Read-only access to repositories you choose. Your private stats stay in your session.</p><a href="/api/github/install" target="_top" id="install-button" class="signout-button" hidden>Choose repositories to include</a><button type="button" id="signout-button" class="signout-button" hidden>Sign out of GitHub</button></div>
+        <p id="form-status" class="form-status" role="status" aria-live="polite"></p>
+      </div>
+      <div class="hero-art" aria-hidden="true"><div class="editor"><div class="editor-chrome"><div class="traffic"><i></i><i></i><i></i></div><span>wrapped.ts — github-wrapped</span><span>⌘ K</span></div><div class="editor-tabs"><span class="selected-tab">wrapped.ts <b>×</b></span><span>stats.json</span></div><div class="editor-body"><div><span class="ln">01</span><span class="token-purple">const</span> year = <span class="token-orange">2026</span>;</div><div><span class="ln">02</span><span class="token-purple">const</span> developer = <span class="token-green">"you"</span>;</div><div><span class="ln">03</span></div><div><span class="ln">04</span><span class="token-purple">async function</span> <span class="token-blue">unwrap</span>() {</div><div><span class="ln">05</span>&nbsp; <span class="token-purple">const</span> story = <span class="token-purple">await</span> github.</div><div><span class="ln">06</span>&nbsp;&nbsp; getYearInCode(developer, year);</div><div><span class="ln">07</span></div><div><span class="ln">08</span>&nbsp; <span class="token-purple">return</span> {</div><div><span class="ln">09</span>&nbsp;&nbsp; commits: <span class="token-green">"every little push"</span>,</div><div><span class="ln">10</span>&nbsp;&nbsp; impact: <span class="token-green">"all yours"</span>,</div><div><span class="ln">11</span>&nbsp;&nbsp; status: <span class="token-green">"shipped"</span></div><div><span class="ln">12</span>&nbsp; };</div><div><span class="ln">13</span>}</div><div class="editor-prompt"><span class="ln">14</span><span class="token-green">❯</span> <span class="blink">▌</span></div></div><div class="editor-status"><span>⎇ main</span><span>UTF-8&nbsp;&nbsp; TypeScript&nbsp;&nbsp; ✓ Ready</span></div></div><div class="floating-tag">// everything you shipped</div></div>
+      <div class="hero-index">SCROLL TO EXPLORE <span aria-hidden="true">↓</span></div>
+    </section>
+    <section class="marquee" aria-label="Your year in code"><div>CODE <span>✳</span> COMMIT <span>✳</span> SHIP <span>✳</span> REPEAT <span>✳</span> CODE <span>✳</span> COMMIT <span>✳</span> SHIP <span>✳</span> REPEAT <span>✳</span></div></section>
+    <section class="preview-section" aria-labelledby="preview-title"><div class="section-kicker">YOUR FILES ARE READY</div><h2 id="preview-title">A whole year.<br><span>One epic changelog.</span></h2><div class="preview-grid"><article class="preview-card preview-lime"><div class="preview-top">⌁ commits.log <span>GIT</span></div><div class="preview-big">git<br>log</div><p>&gt; every little push added up</p></article><article class="preview-card preview-coral"><div class="preview-top">⌁ collaboration.diff <span>DIFF</span></div><div class="preview-big">git<br>diff</div><p>+ PRs, reviews, and ideas shared</p></article><article class="preview-card preview-violet"><div class="preview-top">⌁ repositories.new <span>REPO</span></div><div class="preview-big">git<br>init</div><p>&gt; projects you brought to life</p></article></div><a class="example-link" href="/summary?u=haziqhalifi&amp;year=2026">See Haziq's live 2026 summary ↗</a></section>
+    <section class="closing" aria-labelledby="closing-title"><div class="closing-spark">✳</div><div><div class="section-kicker">READY WHEN YOU ARE</div><h2 id="closing-title">Let's see what<br>you <em>made.</em></h2><a class="closing-button" href="#make">Make your Wrapped</a></div></section>
+  </main>
+  <footer><div class="brand footer-brand"><span class="brand-mark">{ }</span><span>GITHUB<br><strong>WRAPPED</strong></span></div><p>Independent project. Public mode uses searchable GitHub data.<br>Sign in for a private recap from repositories granted to the app.</p><span>MADE FOR BUILDERS · 2026</span></footer>
+  <div id="story" class="story hidden" role="dialog" aria-modal="true" aria-label="GitHub Wrapped story">
+    <div class="story-shell"><div class="story-windowbar"><span class="window-dots"><i></i><i></i><i></i></span><span>github-wrapped / wrapped.code</span><span class="window-command">⌘ K</span></div><div class="story-workspace"><aside class="story-rail" aria-hidden="true"><span class="rail-icon active">▤</span><span class="rail-icon">⌕</span><span class="rail-icon">⑂</span><span class="rail-icon">◫</span><small>EXPLORER</small><p>▾ YEAR_IN_CODE</p><p>⌁ overview.ts</p><p>⌁ commits.log</p><p>⌁ stack.json</p><p>⌁ recap.md</p></aside><div class="story-main"><div class="story-progress" id="story-progress"></div><div class="story-top"><span class="story-brand"><span class="story-tab-icon">TS</span> wrapped.ts <span class="tab-close">×</span></span><div class="story-top-actions"><button id="story-pause" type="button" aria-label="Pause story" aria-pressed="false">Pause</button><button id="story-skip" type="button">Skip to card</button><button id="story-close" class="icon-button" aria-label="Close story">×</button></div></div><div id="story-slide" class="story-slide"></div><div class="story-controls"><button id="story-prev" type="button">← Previous</button><span id="story-count"></span><button id="story-next" type="button">Next →</button></div></div></div><div class="story-statusbar"><span>⑂ main &nbsp; ● 0 problems</span><span>Ln 1, Col 1 &nbsp; UTF-8 &nbsp; TypeScript &nbsp; ✓ Ready</span></div></div>
+  </div>
+  <script src="./app.js?v=17" defer></script>
+</body>
+</html>
