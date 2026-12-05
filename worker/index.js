@@ -6,6 +6,11 @@ const WRAPPED_CSS = __WRAPPED_CSS__;
 const SUMMARY_CSS = __SUMMARY_CSS__;
 const SUMMARY_JS = __SUMMARY_JS__;
 const JS = __APP_JS__;
+const LI_HTML = __LINKEDIN_HTML__;
+const LI_THEME_CSS = __LINKEDIN_THEME_CSS__;
+const LI_CSS = __LINKEDIN_CSS__;
+const LI_JS = __LINKEDIN_MJS__;
+const LI_PARSE_JS = __LINKEDIN_PARSE_MJS__;
 const SESSION = '__Host-ghw_session';
 const FLOW = '__Host-ghw_flow';
 const aiCache = new Map();
@@ -128,6 +133,11 @@ export default {async fetch(request,env){const url=new URL(request.url);const pa
   if(path==='/summary.css')return new Response(SUMMARY_CSS,{headers:secureHeaders('text/css; charset=utf-8')});
   if(path==='/summary.js')return new Response(SUMMARY_JS,{headers:secureHeaders('text/javascript; charset=utf-8')});
   if(path==='/app.js')return new Response(JS,{headers:secureHeaders('text/javascript; charset=utf-8')});
+  if(path==='/linkedin')return new Response(LI_HTML,{headers:secureHeaders('text/html; charset=utf-8')});
+  if(path==='/linkedin-theme.css')return new Response(LI_THEME_CSS,{headers:secureHeaders('text/css; charset=utf-8')});
+  if(path==='/linkedin.css')return new Response(LI_CSS,{headers:secureHeaders('text/css; charset=utf-8')});
+  if(path==='/linkedin.mjs')return new Response(LI_JS,{headers:secureHeaders('text/javascript; charset=utf-8')});
+  if(path==='/linkedin-parse.mjs')return new Response(LI_PARSE_JS,{headers:secureHeaders('text/javascript; charset=utf-8')});
   if(path==='/api/github/status')return json({configured:configured(env)});
   if(path==='/api/github/public-personalize'){
     if(request.method!=='POST')return json({error:'Use POST to personalize.'},405);
