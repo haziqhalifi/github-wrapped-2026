@@ -1,0 +1,23 @@
+/* LinkedIn Wrapped extras. Colours come from linkedin-theme.css (the GitHub theme with the accent swapped). */
+.li .drop-zone{position:relative;border:1px dashed #5b7c96;background:#0d171e;border-radius:5px;padding:30px 20px;display:flex;flex-direction:column;gap:6px;align-items:center;text-align:center;cursor:pointer}
+.li .drop-zone input{position:absolute;inset:0;opacity:0;cursor:pointer;width:100%;height:100%}
+.li .drop-zone:hover,.li .drop-zone.over,.li .drop-zone:focus-visible{border-color:#6cb4ff;background:#10202c;outline:none}
+.li .drop-zone:focus-within{outline:2px solid #6cb4ff;outline-offset:2px}
+.li .drop-zone span{font:500 .8rem 'DM Mono',monospace;color:#8fa9bd}
+.li .file-list{list-style:none;margin:10px 0 0;padding:0;font:500 .78rem 'DM Mono',monospace;color:#a9c4d8;display:flex;flex-wrap:wrap;gap:6px}
+.li .file-list li{border:1px solid #2f4a5f;border-radius:3px;padding:3px 8px}
+.li .li-actions{margin-top:14px}.li .li-actions .year-label{padding-left:18px;color:#c4d3de;font:500 .8rem 'DM Mono',monospace;flex:1}
+.li .li-actions button:disabled{opacity:.45;cursor:not-allowed}
+.li .how{max-width:610px;margin-top:20px;color:#b7c9d6;font-size:.92rem;line-height:1.55}
+.li .how summary{cursor:pointer;font:500 .8rem 'DM Mono',monospace;color:#6cb4ff}
+.li .how ol{padding-left:20px}
+.li-bars{display:flex;align-items:flex-end;gap:5px;height:90px;margin:18px 0 6px}
+.li-bars i{flex:1;background:var(--accent);min-height:2px;border-radius:2px 2px 0 0}
+.li-bars-labels{display:flex;gap:5px;font:500 .6rem 'DM Mono',monospace;color:#789188}.li-bars-labels span{flex:1;text-align:center}
+.li-list{list-style:none;padding:0;margin:14px 0 0;font:500 .9rem 'DM Mono',monospace;line-height:1.9}
+.li-list b{color:var(--accent)}
+.li-empty{opacity:.75}
+@media(max-width:900px){.site-header{height:auto;min-height:70px;flex-wrap:wrap;gap:10px;padding:12px 4.2%}}
+
+.li .story-shell,.li .story-theme-night{--accent:#78bcff;--accent-soft:#78bcff1a}
+.li .story-theme-night .story-progress span.active{background:#78bcff}

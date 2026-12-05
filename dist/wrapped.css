@@ -37,3 +37,9 @@ html.awaiting-private-recap{overflow:hidden}html.awaiting-private-recap .recap-l
 @keyframes recap-progress{0%{transform:translateX(-110%)}50%{transform:translateX(110%)}100%{transform:translateX(320%)}}@keyframes loading-blink{50%{opacity:.25}}
 @media(max-width:600px){.recap-loading{padding:0}.recap-loading-window{min-height:100dvh;border:0}.recap-loading-bar,.recap-loading-footer{font-size:.61rem}.recap-loading-footer span:last-child{display:none}.recap-loading-body{padding:28px}.recap-loading h1{font-size:clamp(2.35rem,11vw,3.4rem)}}
 @media(prefers-reduced-motion:reduce){.recap-loading-track span,.recap-loading-ellipsis{animation:none}.recap-loading-track span{width:100%}}
+
+.mode-tabs{display:flex;gap:4px;border:1px solid #2b3b42;border-radius:6px;padding:3px;font:500 .78rem 'DM Mono',monospace}
+.mode-tabs a{padding:8px 14px;border-radius:4px;color:#9db3a9}
+.mode-tabs a[aria-current=page]{background:#b7ff79;color:#0a1510;font-weight:700}
+.mode-tabs a:not([aria-current]):hover{background:#16221f;color:#fff}
+.mode-tabs a:focus-visible{outline:2px solid #b7ff79;outline-offset:2px}

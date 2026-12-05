@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080d12">
+  <meta name="description" content="Your year on LinkedIn, compiled into a shareable story. Drop your LinkedIn data export; it is read in your browser and never uploaded.">
+  <meta property="og:title" content="LinkedIn Wrapped - Your year in network">
+  <meta property="og:description" content="Connections, posts, reactions and career moves from your own LinkedIn export, processed entirely in your browser.">
+  <title>LinkedIn Wrapped - Your year in network</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./linkedin-theme.css?v=1">
+  <link rel="stylesheet" href="./linkedin.css?v=1">
+</head>
+<body class="li">
+  <div class="noise" aria-hidden="true"></div>
+  <header class="site-header">
+    <a class="brand" href="/linkedin" aria-label="LinkedIn Wrapped home"><span class="brand-mark">in</span><span>linkedin<span class="brand-slash">/</span><strong>wrapped</strong></span></a>
+    <nav class="mode-tabs" aria-label="Wrapped edition"><a href="/">GitHub</a><a href="/linkedin" aria-current="page">LinkedIn</a></nav>
+    <span class="edition"><span class="live-dot"></span> YEAR_IN_NETWORK</span>
+  </header>
+  <main>
+    <section class="hero" id="make" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="eyebrow-dot"></span> $ ./your-year-in-network</div>
+        <h1 id="hero-title">Your network,<br><em>wrapped.</em><span class="cursor">_</span></h1>
+        <p class="hero-sub">Connections, posts, reactions and career moves from your own LinkedIn data export, rendered as a story.</p>
+        <form id="li-form" class="wrap-form">
+          <label for="li-files">$ linkedin-wrapped --export</label>
+          <div id="drop" class="drop-zone" tabindex="0" role="button" aria-describedby="drop-hint">
+            <input id="li-files" type="file" accept=".zip,.csv,application/zip,text/csv" multiple>
+            <strong>Drop your export here</strong>
+            <span id="drop-hint">LinkedIn .zip, or individual .csv files. Click to browse.</span>
+          </div>
+          <ul id="file-list" class="file-list" aria-live="polite"></ul>
+          <div class="input-row li-actions"><label class="year-label" for="year">--year <select id="year" name="year"><option value="2026">2026</option><option value="2025">2025</option><option value="2024">2024</option></select></label><button type="submit" id="unwrap" disabled>Unwrap my year</button></div>
+          <div class="form-bottom"><span>Private by design: nothing is uploaded or stored</span><button type="button" id="demo" class="signout-button">Try the demo</button></div>
+        </form>
+        <p id="form-status" class="form-status" role="status" aria-live="polite"></p>
+        <details class="how">
+          <summary>How do I get my export?</summary>
+          <ol>
+            <li>On LinkedIn open <strong>Settings &amp; Privacy &gt; Data privacy &gt; Get a copy of your data</strong>.</li>
+            <li>Choose the <strong>larger data archive</strong> or pick Connections, Shares, Comments, Reactions, Invitations, Positions, Skills, Certifications and Endorsements.</li>
+            <li>Request it. LinkedIn emails a download link, usually within about 10 minutes for the basic archive.</li>
+            <li>Drop the ZIP here. Files are read by this page in your browser. No server receives them.</li>
+          </ol>
+        </details>
+      </div>
+      <div class="hero-art" aria-hidden="true"><div class="editor"><div class="editor-chrome"><div class="traffic"><i></i><i></i><i></i></div><span>wrapped.ts - linkedin-wrapped</span><span>&#8984; K</span></div><div class="editor-tabs"><span class="selected-tab">network.ts</span><span>export.csv</span></div><div class="editor-body"><div><span class="ln">01</span><span class="token-purple">const</span> year = <span class="token-orange">2026</span>;</div><div><span class="ln">02</span><span class="token-purple">const</span> you = <span class="token-green">"a builder"</span>;</div><div><span class="ln">03</span></div><div><span class="ln">04</span><span class="token-purple">const</span> story = <span class="token-blue">unwrap</span>(</div><div><span class="ln">05</span>&nbsp; <span class="token-green">"Connections.csv"</span>,</div><div><span class="ln">06</span>&nbsp; <span class="token-green">"Shares.csv"</span>, year</div><div><span class="ln">07</span>);</div><div><span class="ln">08</span></div><div><span class="ln">09</span><span class="token-purple">// runs locally, never uploaded</span></div></div><div class="editor-status"><span>main</span><span>UTF-8&nbsp;&nbsp; Ready</span></div></div></div>
+    </section>
+  </main>
+  <footer><div class="brand footer-brand"><span class="brand-mark">in</span><span>LINKEDIN<br><strong>WRAPPED</strong></span></div><p>Independent project, not affiliated with LinkedIn.<br>Your export is processed in this tab only. Close the tab and it is gone.</p><span>MADE FOR BUILDERS &middot; 2026</span></footer>
+  <div id="story" class="story hidden" role="dialog" aria-modal="true" aria-label="LinkedIn Wrapped story">
+    <div class="story-shell"><div class="story-windowbar"><span class="window-dots"><i></i><i></i><i></i></span><span>linkedin-wrapped / wrapped.code</span><span class="window-command">&#8984; K</span></div><div class="story-workspace"><div class="story-main"><div class="story-progress" id="story-progress"></div><div class="story-top"><span class="story-brand"><span class="story-tab-icon">in</span> wrapped.ts</span><div class="story-top-actions"><button id="story-skip" type="button">Skip to card</button><button id="story-close" class="icon-button" aria-label="Close story">&times;</button></div></div><div id="story-slide" class="story-slide"></div><div class="story-controls"><button id="story-prev" type="button">&larr; Previous</button><span id="story-count"></span><button id="story-next" type="button">Next &rarr;</button></div></div></div></div>
+  </div>
+  <script type="module" src="./linkedin.mjs?v=1"></script>
+</body>
+</html>

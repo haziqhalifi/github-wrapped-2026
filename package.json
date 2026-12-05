@@ -1,0 +1,10 @@
+{
+  "name": "github-wrapped",
+  "private": true,
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "lint": "node scripts/lint.mjs",
+    "test": "node --test tests/"
+  },
+  "engines": { "node": ">=20" }
+}
