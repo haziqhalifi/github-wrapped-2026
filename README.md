@@ -10,7 +10,7 @@ This project has no package dependencies. Use Node.js 20 or later.
 node scripts/build.mjs
 ```
 
-`dist/index.html` can be served as a static preview. The signed-in GitHub routes require a Cloudflare Worker deployment using `dist/server/index.js`. The Worker build is assembled from `worker/index.js` and the files in `dist/`.
+`dist/index.html` can be served as a static preview. The signed-in GitHub routes require a server deployment. Vercel uses `api/handler.js` to run the bundled `dist/server/index.js` with project environment variables. The bundle is assembled from `worker/index.js` and the files in `dist/`.
 
 ## Data and privacy
 

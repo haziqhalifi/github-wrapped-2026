@@ -1,0 +1,9 @@
+{
+  "name": "github-wrapped-vercel",
+  "private": true,
+  "type": "module",
+  "version": "1.0.0",
+  "scripts": {
+    "build": "node scripts/build.mjs"
+  }
+}
