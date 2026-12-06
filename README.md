@@ -29,7 +29,9 @@ After GitHub sign-in, a full-screen compilation view appears immediately while t
 
 ## Deployment settings
 
-Configure the following environment variables for the Worker:
+The Vercel project `github-wrapped` serves `wrapped.iamhaziqhalifi.my` and is connected to this repository's `main` branch. Pushes to `main` deploy through Vercel. `vercel.json` routes requests to `api/handler.js`, which runs the bundled server.
+
+Configure the following environment variables in the Vercel project's Production environment:
 
 | Variable | Purpose |
 | --- | --- |
