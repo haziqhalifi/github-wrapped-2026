@@ -1,0 +1,12 @@
+{
+  "name": "github-wrapped",
+  "main": "dist/server/index.js",
+  "build": { "command": "node scripts/build.mjs" },
+  "compatibility_date": "2026-12-01",
+  "vars": {
+    "GITHUB_APP_CLIENT_ID": "Iv23lijjXlxmWSeqkAxR",
+    "GITHUB_APP_SLUG": "code-wrapped-by-haziq",
+    "PUBLIC_BASE_URL": "https://wrapped.iamhaziqhalifi.my"
+  },
+  "observability": { "enabled": true }
+}
